@@ -1,7 +1,7 @@
 Welcome to the ku-polls wiki!
 
 * [[Vision Statement]]
-* [[Requirements]]
+* [Requirements](https://github.com/Peanutt47/ku-polls/blob/main/requirements.txt)
 * [[Development]]
 * [[Iteration 1 Plan]]
 * [[Iteration 2 Plan]]
