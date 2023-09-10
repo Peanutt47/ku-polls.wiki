@@ -15,4 +15,4 @@ Automatic code coverage to measure how well unit tests cover the code.
 ## Milestone
 
 ## Tasks
-All tasks were recorded on the [Task Board](
+All tasks were recorded on the [Task Board](https://github.com/users/Peanutt47/projects/1/views/4)
