@@ -13,6 +13,9 @@ Automatic running of unit tests.
 Automatic code coverage to measure how well unit tests cover the code.
 
 ## Milestone
+1. User can't vote if poll is expired
+2. Application can handle error and redirect
+3. Application secure
 
 ## Tasks
 All tasks were recorded on the [Task Board](https://github.com/users/Peanutt47/projects/1/views/4)
