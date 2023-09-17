@@ -7,6 +7,6 @@ The image show how model relate to each other.
 * Question: ku-polls's question
 ## Relation
 * `User` can vote 1 vote for each `Question`
-* `Vote` contain a user and choice
-* `Choice` can only in one question
+* `Vote` contain a `user` and `choice`
+* `Choice` can only in one `question`
 * `Question` is one-to-many with `Choice`, One question has many Choice
